@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-02T14:15:47+00:00",
+  "source_url": "https://diw-dataset.diw.go.th/dataset/2d778482-a081-4b1e-9803-89e35523c50c/resource/326c8b48-1b0a-4e0e-8eca-4da485abd170/download/factype3.csv",
+  "meaning": "Initial baseline; no records are classified as new.",
+  "initial_baseline": true,
+  "type_codes": [
+    "10100",
+    "10500",
+    "10600"
+  ],
+  "count": 0,
+  "records": []
+}
